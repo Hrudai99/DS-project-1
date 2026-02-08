@@ -127,14 +127,15 @@ main(){
     	case 1:Add(table,SIZE);break;
     	case 2:Display(table,SIZE);break;
     	case 3:BubbleSortByPriority(table,SIZE);break;
-    	case 4:InsertionSortByPid();break;
-    	case 5:shellSortByBT();break;
-    	case 6:linearSearchByPid();break;
+    	case 4:InsertionSortByPid(table,SIZE);break;
+    	case 5:shellSortByBT(table,SIZE);break;
+    	case 6:linearSearchByPid(table,SIZE,key);break;
     	case 7:printf("come here after sorting");
-		       BinarySearchByPid();break;
+		       BinarySearchByPid(table,SIZE,key);break;
 	    case 8:exit(0);break;	
 	}
 }
     
 	
 }
+
